@@ -1,0 +1,72 @@
+{
+ "name": "إدارة قسمي | Ma Classe",
+ "short_name": "إدارة قسمي",
+ "description": "منصة ذكية لتدبير القسم وتتبع التعلمات",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f3f8fb",
+ "theme_color": "#0f6296",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "id": "./",
+ "orientation": "any",
+ "categories": [
+  "education",
+  "productivity"
+ ],
+ "display_override": [
+  "standalone",
+  "minimal-ui"
+ ],
+ "shortcuts": [
+  {
+   "name": "تسجيل الغياب",
+   "url": "./index.html#/absences",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "النتائج",
+   "url": "./index.html#/grades",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "التشخيص",
+   "url": "./index.html#/diagnosis",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}
